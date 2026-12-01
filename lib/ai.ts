@@ -4,7 +4,7 @@ export const anthropic = new Anthropic({
   apiKey: process.env.ANTHROPIC_API_KEY,
 });
 
-export const MODEL = process.env.ANTHROPIC_MODEL || "claude-sonnet-4-6";
+export const MODEL = process.env.ANTHROPIC_MODEL || "claude-sonnet-5-5";
 
 /** Texte réellement exploitable : ni vide, ni placeholder recopié du template ("...", "…"). */
 export function usableText(s: unknown): s is string {
