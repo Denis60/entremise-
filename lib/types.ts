@@ -1,6 +1,11 @@
 export type Profile = {
   id: string;
-  siret: string;
+  siret: string | null;
+  siren: string | null;
+  identification: "a_faire" | "identifiee" | "a_preciser" | "introuvable";
+  sirene: Record<string, any>;
+  contact_name: string | null;
+  onboarded_at: string | null;
   company_name: string;
   activity_description: string;
   revenue_band: string | null;
